@@ -181,6 +181,8 @@
     <SDK>macOS</SDK>
     <DelphiSDK>Delphi 11</DelphiSDK>
     <MinimumSDKVersion>11.0</MinimumSDKVersion>
+    <!-- Keep the archive linkable by consumers targeting the minimum OS, even on newer build SDKs. -->
+    <DeploymentTargetVersion>11.0</DeploymentTargetVersion>
     <Architecture>x86_64;arm64</Architecture>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Target)' == 'Delphi.12.Windows' ">
@@ -199,6 +201,8 @@
     <SubMode>Darwin</SubMode>
     <SDK>macOS</SDK>
     <MinimumSDKVersion>11.0</MinimumSDKVersion>
+    <!-- Keep the archive linkable by consumers targeting the minimum OS, even on newer build SDKs. -->
+    <DeploymentTargetVersion>11.0</DeploymentTargetVersion>
     <DelphiSDK>Delphi 12</DelphiSDK>
     <Architecture>x86_64;arm64</Architecture>
   </PropertyGroup>
@@ -219,6 +223,8 @@
     <SubMode>Darwin</SubMode>
     <SDK>macOS</SDK>
     <MinimumSDKVersion>11.0</MinimumSDKVersion>
+    <!-- Keep the archive linkable by consumers targeting the minimum OS, even on newer build SDKs. -->
+    <DeploymentTargetVersion>11.0</DeploymentTargetVersion>
     <DelphiSDK>Delphi 13</DelphiSDK>
     <Architecture>x86_64;arm64</Architecture>
   </PropertyGroup>
